@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="CalorieBurn.Application/CalorieBurn.Application.csproj" />
+  <Project Path="CalorieBurn.Domain/CalorieBurn.Domain.csproj" />
+  <Project Path="CalorieBurn.Infrastructure/CalorieBurn.Infrastructure.csproj" />
+  <Project Path="CalorieBurnPrediction/CalorieBurnPrediction.csproj" />
+</Solution>

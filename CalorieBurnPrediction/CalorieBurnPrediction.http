@@ -1,0 +1,6 @@
+@CalorieBurnPrediction_HostAddress = http://localhost:5070
+
+GET {{CalorieBurnPrediction_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
